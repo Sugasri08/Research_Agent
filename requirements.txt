@@ -1,0 +1,5 @@
+groq
+requests
+streamlit
+pypdf
+scikit-learn
